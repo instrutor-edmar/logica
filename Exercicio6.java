@@ -7,7 +7,16 @@ public class Exercicio6 {
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in);
 		
-		 //escreva seu código aqui
+		double cotacao, dolarDisponivel, reaisConvertidos;
+		
+		System.out.print("Digite a cotação do dólar (R$): ");
+		cotacao = input.nextDouble();
+		System.out.print("Digite a quantidade de dólares: ");
+		dolarDisponivel = input.nextDouble();
+		
+		reaisConvertidos = dolarDisponivel * cotacao;
+		
+		System.out.printf("R$ %.2f%n", reaisConvertidos);
 
 		 input.close();
 	}

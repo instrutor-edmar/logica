@@ -8,7 +8,21 @@ public class Exercicio8 {
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in); 
 
-		 //escreva seu código aqui
+		int quantidade;
+		double preco, total;
+		
+		System.out.print("Digite a quantidade de maçãs: ");
+		quantidade = input.nextInt();
+		
+		if (quantidade < 12) {
+			preco = 0.30;
+		} else {
+			preco = 0.25;
+		}
+		
+		total = quantidade * preco;
+		
+		System.out.printf("Custo total: R$ %.2f%n", total);
 
 		input.close();
 	}

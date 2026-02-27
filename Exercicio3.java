@@ -6,7 +6,13 @@ public class Exercicio3 {
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in);
 		
-		 //escreva seu código aqui
+		int numero;
+		System.out.print("Digite um número: ");
+		numero = input.nextInt();
+		
+		if (numero > 20) {
+			System.out.println(numero);
+		}
 
 		input.close();
 	}

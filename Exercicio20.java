@@ -7,7 +7,18 @@ import java.util.Scanner;
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in); 
 
-		//escreva seu código aqui
+		int anoNascimento, idade, anoAtual = 2026;
+		
+		System.out.print("Digite o ano de nascimento: ");
+		anoNascimento = input.nextInt();
+		
+		idade = anoAtual - anoNascimento;
+		
+		if (idade >= 18) {
+			System.out.println("Pode votar");
+		} else {
+			System.out.println("Não pode votar");
+		}
 		
 		input.close();
 	}

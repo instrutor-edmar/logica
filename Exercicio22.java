@@ -17,7 +17,12 @@ public class Exercicio22 {
 		System.out.print("Digite o terceiro valor: ");
 		num3 = input.nextInt();
 		
-		 //escreva seu código aqui
+		int[] numeros = {num1, num2, num3};
+		java.util.Arrays.sort(numeros);
+		
+		for (int n : numeros) {
+			System.out.println(n);
+		}
 		
 		input.close();
 	}

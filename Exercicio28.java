@@ -9,7 +9,22 @@ public class Exercicio28 {
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in);
 		
-		 //escreva seu código aqui
+		int angulo1, angulo2, angulo3;
+		
+		System.out.print("Digite o primeiro ângulo: ");
+		angulo1 = input.nextInt();
+		System.out.print("Digite o segundo ângulo: ");
+		angulo2 = input.nextInt();
+		System.out.print("Digite o terceiro ângulo: ");
+		angulo3 = input.nextInt();
+		
+		if (angulo1 == 90 || angulo2 == 90 || angulo3 == 90) {
+			System.out.println("Triângulo Retângulo");
+		} else if (angulo1 > 90 || angulo2 > 90 || angulo3 > 90) {
+			System.out.println("Triângulo Obtusângulo");
+		} else {
+			System.out.println("Triângulo Acutângulo");
+		}
 		
 		input.close();
 	}
