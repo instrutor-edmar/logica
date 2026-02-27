@@ -7,7 +7,14 @@ public class Exercicio7 {
 	public static void main(String[] args) {
 		 Scanner input = new Scanner(System.in); 
 		 
-		 //escreva seu código aqui		 
+		 double valorDepositado, rendimento;
+		 
+		 System.out.print("Digite o valor depositado: R$ ");
+		 valorDepositado = input.nextDouble();
+		 
+		 rendimento = valorDepositado * 0.007;
+		 
+		 System.out.printf("Valor com rendimento: R$ %.2f%n", valorDepositado + rendimento);
 
 		input.close();
 	}

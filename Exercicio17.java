@@ -11,14 +11,20 @@ public class Exercicio17 {
 		int num;
 		double quadrado, cubo, raiz;
 		
-		System.out.print("Digite um número maior do que 0: ");
-		num = input.nextInt();
-		
-		quadrado = Math.pow(num, 2);
-		cubo = Math.pow(num, 3);
-		raiz = Math.sqrt(num);
-		
-		//escreva seu código aqui
+		while (true) {
+			System.out.print("Digite um número maior do que 0: ");
+			num = input.nextInt();
+			
+			if (num <= 0) {
+				break;
+			}
+			
+			quadrado = Math.pow(num, 2);
+			cubo = Math.pow(num, 3);
+			raiz = Math.sqrt(num);
+			
+			System.out.printf("Número: %d, Quadrado: %.2f, Cubo: %.2f, Raiz: %.2f%n", num, quadrado, cubo, raiz);
+		}
 			
 		input.close();
 	}

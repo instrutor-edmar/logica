@@ -8,7 +8,25 @@ public class Exercicio16 {
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in); 
 
-		//escreva seu código aqui
+		double salarioCarlos, salarioJoao, montanteCarlos, montanteJoao;
+		int meses = 0;
+		
+		System.out.print("Digite o salário de Carlos: R$ ");
+		salarioCarlos = input.nextDouble();
+		salarioJoao = salarioCarlos / 3;
+		
+		montanteCarlos = salarioCarlos;
+		montanteJoao = salarioJoao;
+		
+		while (montanteJoao < montanteCarlos) {
+			montanteCarlos *= 1.02; // 2% ao mês
+			montanteJoao *= 1.05;   // 5% ao mês
+			meses++;
+		}
+		
+		System.out.println("Meses necessários: " + meses);
+		System.out.printf("Montante de Carlos: R$ %.2f%n", montanteCarlos);
+		System.out.printf("Montante de João: R$ %.2f%n", montanteJoao);
 		
 		input.close();
 	}

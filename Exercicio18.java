@@ -31,7 +31,8 @@ public class Exercicio18 {
 		
 		int codigo, horasTrabalhadas, qtdeFuncionarios = 10;
 		char turno, categoria;
-		double valorHora, salarioInicial, auxilioAlimentacao;
+		double valorHora, salarioInicial, auxilioAlimentacao, salarioFinal;
+		double salarioMinimo = 450.00;
 		
 		for (int i = qtdeFuncionarios; i > 0; i-- ) {
 			turno = 'X';
@@ -44,25 +45,61 @@ public class Exercicio18 {
 			
 			while (turno != 'M' && turno != 'V' && turno != 'N') {
 				turno = input.next().charAt(0);
+				turno = Character.toUpperCase(turno);
 				
 				if (turno != 'M' && turno != 'V' && turno != 'N') {
-					System.out.println("Turno inválido"); }
+					System.out.println("Turno inválido"); 
+				}
 			}
 			
 			System.out.print("Insira a categoria do funcionário (O - operário ou G - gerente): ");
 			
 			while (categoria != 'G' && categoria != 'O') {
 				categoria = input.next().charAt(0);
+				categoria = Character.toUpperCase(categoria);
 				
 				if (categoria != 'G' && categoria != 'O') {
-					System.out.println("Categoria inválida"); }
+					System.out.println("Categoria inválida"); 
+				}
 			}
 			
+			System.out.print("Digite o número de horas trabalhadas: ");
+			horasTrabalhadas = input.nextInt();
 			
+			// Calcular valor da hora
+			if (categoria == 'G' && turno == 'N') {
+				valorHora = salarioMinimo * 0.18;
+			} else if (categoria == 'G' && (turno == 'M' || turno == 'V')) {
+				valorHora = salarioMinimo * 0.15;
+			} else if (categoria == 'O' && turno == 'N') {
+				valorHora = salarioMinimo * 0.13;
+			} else {
+				valorHora = salarioMinimo * 0.10;
+			}
 			
-			double salarioMinimo = 450.00;
+			// Calcular salário inicial
+			salarioInicial = horasTrabalhadas * valorHora;
 			
-			 //escreva seu código aqui
+			// Calcular auxílio-alimentação
+			if (salarioInicial <= 300) {
+				auxilioAlimentacao = salarioInicial * 0.20;
+			} else if (salarioInicial <= 600) {
+				auxilioAlimentacao = salarioInicial * 0.15;
+			} else {
+				auxilioAlimentacao = salarioInicial * 0.05;
+			}
+			
+			salarioFinal = salarioInicial + auxilioAlimentacao;
+			
+			// Exibir dados
+			System.out.println("\n--- Dados do Funcionário ---");
+			System.out.println("Código: " + codigo);
+			System.out.println("Horas Trabalhadas: " + horasTrabalhadas);
+			System.out.printf("Valor da Hora: R$ %.2f%n", valorHora);
+			System.out.printf("Salário Inicial: R$ %.2f%n", salarioInicial);
+			System.out.printf("Auxílio-Alimentação: R$ %.2f%n", auxilioAlimentacao);
+			System.out.printf("Salário Final: R$ %.2f%n\n", salarioFinal);
+		}
 
 		input.close();
 	} 

@@ -8,7 +8,25 @@ public class Exercicio15 {
 	public static void main(String[] args) {
 		Scanner input = new Scanner(System.in); 
 
-		//escreva seu código aqui
+		double salarioBruto, gratificacao, imposto, salarioFinal;
+		
+		System.out.print("Digite o salário bruto: R$ ");
+		salarioBruto = input.nextDouble();
+		
+		if (salarioBruto <= 350) {
+			gratificacao = 100;
+		} else if (salarioBruto >= 351 && salarioBruto <= 600) {
+			gratificacao = 75;
+		} else if (salarioBruto >= 601 && salarioBruto <= 900) {
+			gratificacao = 50;
+		} else {
+			gratificacao = 35;
+		}
+		
+		imposto = salarioBruto * 0.07;
+		salarioFinal = salarioBruto + gratificacao - imposto;
+		
+		System.out.printf("Valor a receber: R$ %.2f%n", salarioFinal);
 		
 		input.close();
 	}
