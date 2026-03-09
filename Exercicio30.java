@@ -7,7 +7,20 @@ public class Exercicio30 {
 		Scanner input = new Scanner(System.in); 
 
 		//escreva seu código aqui
+		 int numero = input.nextInt();
+		 int fatorial = calcularFatorial(numero);
+		 System.out.println(fatorial);
+
 		
 		input.close();
 	}
+	
+	public static int calcularFatorial(int n) {
+		if (n == 0) {
+			return 1;
+		} else {
+			return n * calcularFatorial(n - 1);
+		}
+	}
+	
 }

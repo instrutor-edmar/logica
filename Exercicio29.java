@@ -7,6 +7,12 @@ public class Exercicio29 {
 		Scanner input = new Scanner(System.in); 
 
 		//escreva seu código aqui
+		 int numero = input.nextInt();
+		 if (numero % 3 == 0) {
+		 	System.out.println("É múltiplo de 3");
+		 } else {
+		 	System.out.println("Não é múltiplo de 3");
+		 }
 		
 		input.close();
 	}

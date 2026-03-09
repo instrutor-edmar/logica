@@ -8,6 +8,11 @@ public class Exercicio6 {
 		Scanner input = new Scanner(System.in);
 		
 		 //escreva seu código aqui
+		 double cotacaoDolar = input.nextDouble();
+		 double quantidadeDolar = input.nextDouble();
+		 double valorReal = cotacaoDolar * quantidadeDolar;
+		 System.out.println(valorReal);
+		 
 
 		 input.close();
 	}

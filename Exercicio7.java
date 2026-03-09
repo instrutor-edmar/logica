@@ -7,7 +7,11 @@ public class Exercicio7 {
 	public static void main(String[] args) {
 		 Scanner input = new Scanner(System.in); 
 		 
-		 //escreva seu código aqui		 
+		 //escreva seu código aqui	
+		 double valorDepositado = input.nextDouble();
+		 double valorComRendimento = valorDepositado * (1 + 0.007);
+		 System.out.println(valorComRendimento);
+		 	 
 
 		input.close();
 	}

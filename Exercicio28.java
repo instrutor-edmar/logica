@@ -10,6 +10,16 @@ public class Exercicio28 {
 		Scanner input = new Scanner(System.in);
 		
 		 //escreva seu código aqui
+		 int angulo1 = input.nextInt();
+		 int angulo2 = input.nextInt();
+		 int angulo3 = input.nextInt();
+		 if (angulo1 == 90 || angulo2 == 90 || angulo3 == 90) {
+		 	System.out.println("Retângulo");
+		 } else if (angulo1 > 90 || angulo2 > 90 || angulo3 > 90) {
+		 	System.out.println("Obtusângulo");
+		 } else {
+		 	System.out.println("Acutângulo");
+		 }
 		
 		input.close();
 	}

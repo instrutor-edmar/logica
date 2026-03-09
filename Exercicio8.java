@@ -9,6 +9,15 @@ public class Exercicio8 {
 		Scanner input = new Scanner(System.in); 
 
 		 //escreva seu código aqui
+		 int quantidadeMacas = input.nextInt();
+		 double precoUnitario;
+		 if (quantidadeMacas < 12) {
+		 	precoUnitario = 0.30;
+		 } else {
+		 	precoUnitario = 0.25;
+		 }
+		 double custoTotal = quantidadeMacas * precoUnitario;
+		 System.out.println(custoTotal);
 
 		input.close();
 	}

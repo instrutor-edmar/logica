@@ -7,7 +7,21 @@ public class Exercicio32 {
 		Scanner input = new Scanner(System.in); 
 
 		//escreva seu código aqui
+		 int numero = input.nextInt();
+		 int somatorio = calcularSomatorio(numero);
+		 System.out.println(somatorio);
+
+
 		
 		input.close();
 	}
+	
+	public static int calcularSomatorio(int n) {
+		if (n == 0) {
+			return 0;
+		} else {
+			return n + calcularSomatorio(n - 1);
+		}
+	}
+	
 }

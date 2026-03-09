@@ -8,6 +8,12 @@ public class Exercicio21 {
 		Scanner input = new Scanner(System.in);
 	
 		 //escreva seu código aqui
+		 int senha = input.nextInt();
+		 if (senha == 1234) {
+		 	System.out.println("ACESSO PERMITIDO");
+		 } else {
+		 	System.out.println("ACESSO NEGADO");
+		 }
 		
 		input.close();
 	}

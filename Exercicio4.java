@@ -8,6 +8,13 @@ public class Exercicio4 {
 		Scanner input = new Scanner (System.in);
 		
 		 //escreva seu código aqui
+		 String nome = input.nextLine();
+		 double nota1 = input.nextDouble();
+		 double nota2 = input.nextDouble();
+		 double nota3 = input.nextDouble();
+		 double media = (nota1 + nota2 + nota3) / 3;
+		 System.out.println(nome + " " + media);
+		 
 		
 		input.close();
 	}

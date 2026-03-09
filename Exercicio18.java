@@ -67,3 +67,4 @@ public class Exercicio18 {
 		input.close();
 	} 
 }
+}

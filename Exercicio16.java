@@ -9,6 +9,19 @@ public class Exercicio16 {
 		Scanner input = new Scanner(System.in); 
 
 		//escreva seu código aqui
+		 double salarioCarlos = input.nextDouble();
+		 double salarioJoao = salarioCarlos / 3;
+		 double valorCarlos = salarioCarlos;
+		 double valorJoao = salarioJoao;
+		 int meses = 0;
+		 
+		 while (valorJoao < valorCarlos) {
+		 	valorCarlos *= 1.02;
+		 	valorJoao *= 1.05;
+		 	meses++;
+		 }
+		 
+		 System.out.println(meses);
 		
 		input.close();
 	}

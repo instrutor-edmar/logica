@@ -36,6 +36,24 @@ public class Exercicio13 {
 		Scanner input = new Scanner(System.in);
 
 		 //escreva seu código aqui
+		 double horasExtras = input.nextDouble();
+		 double horasFaltas = input.nextDouble();
+		 double H = horasExtras - (0.67 * horasFaltas);
+		 double minutos = H * 60;
+		 double gratificacao;
+		 if (minutos < 600) {
+		 	gratificacao = 100.00;
+		 } else if (minutos <= 1200) {
+		 	gratificacao = 200.00;
+		 } else if (minutos <= 1800) {
+		 	gratificacao = 300.00;
+		 } else if (minutos <= 2400) {
+		 	gratificacao = 400.00;
+		 } else {
+		 	gratificacao = 500.00;
+		 }
+		 System.out.println(gratificacao);
+		 
 		
 		input.close();
 	}

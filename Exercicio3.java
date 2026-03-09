@@ -8,6 +8,11 @@ public class Exercicio3 {
 		
 		 //escreva seu código aqui
 
+		 int numero = input.nextInt();
+		 if (numero > 20) {
+		 	System.out.println(numero);
+		 }
+		 
 		input.close();
 	}
 }

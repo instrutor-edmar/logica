@@ -9,6 +9,22 @@ public class Exercicio9 {
 		Scanner input = new Scanner(System.in); 
 
 		 //escreva seu código aqui
+		 int idade = input.nextInt();
+		 String categoria;
+		 
+		 if (idade < 5) {
+		 	categoria = "nenhuma";
+		 } else if (idade <= 7) {
+		 	categoria = "infantil";
+		 } else if (idade <= 10) {
+		 	categoria = "juvenil";
+		 } else if (idade <= 15) {
+		 	categoria = "adolescente";
+		 } else if (idade <= 30) {
+		 	categoria = "adulto";
+		 } else {
+		 	categoria = "sênior";
+		 }
 
 		input.close();
 	}

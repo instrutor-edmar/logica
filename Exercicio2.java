@@ -13,7 +13,17 @@ public class Exercicio2 {
 		double litros;
 		double kmtotal;
 
-		 //escreva seu código aqui
+		 System.out.print("Digite a distância inicial (km): ");
+		 kmi = input.nextDouble();
+		 System.out.print("Digite a distância final (km): ");
+		 kmf = input.nextDouble();
+		 System.out.print("Digite o total de litros consumidos: ");
+		 litros = input.nextDouble();
+
+		 kmtotal = kmf - kmi;
+		 ConsumoMedio = kmtotal / litros;
+
+		 System.out.println("\nConsumo médio do automóvel: " + ConsumoMedio + " km/l");
 
 		input.close();
 	}

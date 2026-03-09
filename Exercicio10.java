@@ -8,6 +8,13 @@ public class Exercicio10 {
 
 		//escreva seu código aqui
 		
+		 int numero = input.nextInt();
+		 if (numero % 2 == 0) {
+		 	System.out.println("Par");
+		 } else {
+		 	System.out.println("Ímpar");
+		 }
+		 
 		input.close();
 	}
 }

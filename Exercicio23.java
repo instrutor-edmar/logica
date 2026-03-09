@@ -13,6 +13,21 @@ public class Exercicio23 {
 		Scanner input = new Scanner(System.in);
 		
 		//escreva seu código aqui
+		 int numeroLados = input.nextInt();
+		 double medidaLado = input.nextDouble();
+		 if (numeroLados == 3) {
+		 	double areaTriangulo = (Math.sqrt(3) / 4) * Math.pow(medidaLado, 2);
+		 	System.out.println("TRIÂNGULO");
+		 	System.out.println(areaTriangulo);
+		 } else if (numeroLados == 4) {
+		 	double areaQuadrado = Math.pow(medidaLado, 2);
+		 	System.out.println("QUADRADO");
+		 	System.out.println(areaQuadrado);
+		 } else if (numeroLados == 5) {
+		 	System.out.println("PENTÁGONO");
+		 } else {
+		 	System.out.println("Número de lados inválido");
+		 }
 		
 		input.close();
 	}
